@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" role="img" aria-labelledby="title desc">
+  <title id="title">Phase 4: Let agents change infrastructure safely</title>
+  <desc id="desc">Phase 4: on the left, an alarm about a growing webhook queue starts the agent loop, which checks the queue, the workers, the database, and Stripe within a step budget; the agent proposes a fix as a Terraform pull request, the pipeline runs a plan and the AI review, a human approves, and only the pipeline applies; on the right, about 15 recorded incidents and change requests are replayed to the agent, graded, and the pass rate gates CI</desc>
+  <defs>
+    <style>
+      .t { font-family:'Helvetica Neue',Arial,sans-serif; font-weight:700; fill:#1d2430; }
+      .d { font-family:'Helvetica Neue',Arial,sans-serif; font-weight:400; fill:#5a6b80; }
+      .m { font-family:Menlo,Consolas,monospace; }
+      .z { font-family:'Helvetica Neue',Arial,sans-serif; font-weight:700; fill:#5a6b80; letter-spacing:1.2px; }
+      .node { fill:#ffffff; stroke:#1d2430; stroke-width:2; }
+    </style>
+  </defs>
+
+  <rect width="960" height="640" fill="#ffffff"/>
+
+  <!-- Header -->
+  <rect x="32" y="28" width="84" height="24" rx="12" fill="#c07a1e"/>
+  <text x="74" y="44.5" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="12" letter-spacing="1.5" fill="#ffffff">PHASE 4</text>
+  <text x="128" y="45" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="20" fill="#1d2430">Let agents change infrastructure safely</text>
+
+  <!-- Zone: agent -->
+  <rect x="32" y="66" width="456" height="466" rx="14" fill="#f1f4f8" stroke="#d5dce5" stroke-width="1"/>
+  <text x="48" y="90" class="z" font-size="14">AGENT</text>
+  <!-- Zone: evaluation -->
+  <rect x="504" y="66" width="424" height="466" rx="14" fill="#f1f4f8" stroke="#d5dce5" stroke-width="1"/>
+  <text x="520" y="90" class="z" font-size="14">EVALUATION</text>
+  <!-- Agent loop frame -->
+  <rect x="40" y="172" width="440" height="180" rx="12" fill="none" stroke="#5a6b80" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <rect x="276" y="160" width="184" height="24" rx="12" fill="#ffffff" stroke="#5a6b80" stroke-width="1.5"/>
+  <text x="368" y="177" text-anchor="middle" class="t" font-size="14">step budget + timeouts</text>
+  <!-- Agent nodes -->
+  <rect x="52" y="100" width="172" height="54" rx="12" class="node"/>
+  <text x="138.0" y="123" text-anchor="middle" class="t" font-size="15">Alarm</text>
+  <text x="138.0" y="143" text-anchor="middle" class="d" font-size="14">webhook queue growing</text>
+  <rect x="52" y="188" width="172" height="150" rx="12" fill="#f9eedb" stroke="#c07a1e" stroke-width="2"/>
+  <text x="138.0" y="228" text-anchor="middle" class="t" font-size="16">Agent chooses</text>
+  <text x="138.0" y="248" text-anchor="middle" class="t" font-size="16">next check</text>
+  <line x1="72" y1="268" x2="204" y2="268" stroke="#c07a1e" stroke-width="1"/>
+  <text x="138.0" y="293" text-anchor="middle" class="d" font-size="14">can read and open PRs,</text>
+  <text x="138.0" y="312" text-anchor="middle" class="d" font-size="14">never apply</text>
+  <rect x="268" y="188" width="200" height="72" rx="12" class="node"/>
+  <text x="368.0" y="211" text-anchor="middle" class="t" font-size="15">Check</text>
+  <text x="368.0" y="231" text-anchor="middle" class="d" font-size="14">queue, workers,</text>
+  <text x="368.0" y="250" text-anchor="middle" class="d" font-size="14">RDS, Stripe</text>
+  <rect x="268" y="296" width="200" height="42" rx="12" class="node"/>
+  <text x="368.0" y="322" text-anchor="middle" class="t" font-size="15">Read result</text>
+  <rect x="52" y="384" width="172" height="56" rx="12" class="node"/>
+  <text x="138.0" y="407" text-anchor="middle" class="t" font-size="15">Likely cause</text>
+  <text x="138.0" y="427" text-anchor="middle" class="t" font-size="15">+ Terraform PR</text>
+  <rect x="268" y="384" width="200" height="56" rx="12" class="node"/>
+  <text x="368.0" y="407" text-anchor="middle" class="t" font-size="15">Plan + AI review</text>
+  <text x="368.0" y="427" text-anchor="middle" class="d" font-size="14">in CI (GitHub Actions)</text>
+  <rect x="268" y="472" width="200" height="44" rx="12" class="node"/>
+  <text x="368.0" y="499" text-anchor="middle" class="t" font-size="15">Human approves</text>
+  <rect x="52" y="472" width="172" height="44" rx="12" class="node"/>
+  <text x="138.0" y="499" text-anchor="middle" class="t" font-size="15">Pipeline applies</text>
+  <!-- Agent connectors -->
+  <path d="M138,156 L138,169" fill="none" stroke="#1d2430" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="138,180 132,168 144,168" fill="#1d2430"/>
+  <path d="M226,224 L249,224" fill="none" stroke="#1d2430" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="260,224 248,230 248,218" fill="#1d2430"/>
+  <path d="M368,262 L368,277" fill="none" stroke="#1d2430" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="368,288 362,276 374,276" fill="#1d2430"/>
+  <path d="M266,317 L243,317" fill="none" stroke="#1d2430" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="232,317 244,311 244,323" fill="#1d2430"/>
+  <path d="M138,340 L138,365" fill="none" stroke="#1d2430" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="138,376 132,364 144,364" fill="#1d2430"/>
+  <text x="148.0" y="372" text-anchor="start" class="d" font-size="14">when done</text>
+  <path d="M226,412 L249,412" fill="none" stroke="#1d2430" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="260,412 248,418 248,406" fill="#1d2430"/>
+  <path d="M368,442 L368,453" fill="none" stroke="#1d2430" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="368,464 362,452 374,452" fill="#1d2430"/>
+  <path d="M266,494 L243,494" fill="none" stroke="#1d2430" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="232,494 244,488 244,500" fill="#1d2430"/>
+  <!-- Evaluation nodes -->
+  <rect x="524" y="100" width="384" height="56" rx="12" class="node"/>
+  <text x="716" y="123" text-anchor="middle" class="t" font-size="15">~15 recorded incidents + change requests</text>
+  <text x="716" y="143" text-anchor="middle" class="d" font-size="14">inputs, tool responses, answer key</text>
+  <rect x="524" y="192" width="168" height="56" rx="12" class="node"/>
+  <text x="608.0" y="215" text-anchor="middle" class="t" font-size="15">Replay</text>
+  <text x="608.0" y="235" text-anchor="middle" class="d" font-size="14">same data every run</text>
+  <rect x="740" y="192" width="168" height="56" rx="12" class="node"/>
+  <text x="824.0" y="215" text-anchor="middle" class="t" font-size="15">Agent</text>
+  <text x="824.0" y="235" text-anchor="middle" class="d" font-size="14">version under test</text>
+  <rect x="740" y="284" width="168" height="56" rx="12" class="node"/>
+  <text x="824.0" y="307" text-anchor="middle" class="t" font-size="15">Grade</text>
+  <text x="824.0" y="327" text-anchor="middle" class="d" font-size="14">against answer key</text>
+  <rect x="524" y="284" width="168" height="56" rx="12" class="node"/>
+  <text x="608.0" y="317" text-anchor="middle" class="t" font-size="15">Pass rate</text>
+  <rect x="524" y="376" width="168" height="48" rx="12" class="node"/>
+  <text x="608.0" y="405" text-anchor="middle" class="t" font-size="15">CI gate</text>
+  <rect x="740" y="376" width="168" height="48" rx="12" class="node"/>
+  <text x="824.0" y="405" text-anchor="middle" class="t" font-size="15">Merge</text>
+  <rect x="740" y="464" width="168" height="48" rx="12" class="node"/>
+  <text x="824.0" y="493" text-anchor="middle" class="t" font-size="15">Build fails</text>
+  <!-- Evaluation connectors -->
+  <path d="M608,158 L608,173" fill="none" stroke="#1d2430" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="608,184 602,172 614,172" fill="#1d2430"/>
+  <path d="M694,220 L721,220" fill="none" stroke="#1d2430" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="732,220 720,226 720,214" fill="#1d2430"/>
+  <path d="M824,250 L824,265" fill="none" stroke="#1d2430" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="824,276 818,264 830,264" fill="#1d2430"/>
+  <path d="M738,312 L711,312" fill="none" stroke="#1d2430" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="700,312 712,306 712,318" fill="#1d2430"/>
+  <path d="M608,342 L608,357" fill="none" stroke="#1d2430" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="608,368 602,356 614,356" fill="#1d2430"/>
+  <path d="M694,400 L721,400" fill="none" stroke="#1d2430" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="732,400 720,406 720,394" fill="#1d2430"/>
+  <text x="716" y="390" text-anchor="middle" class="d" font-size="14">pass</text>
+  <path d="M608,426 L608,480 Q608,488 616,488 L721,488" fill="none" stroke="#1d2430" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="732,488 720,482 720,494" fill="#1d2430"/>
+  <text x="622.0" y="478" text-anchor="start" class="d" font-size="14">below threshold</text>
+
+  <!-- Security practice -->
+  <rect x="32" y="573" width="434" height="30" rx="10" fill="#e8f5ec" stroke="#2e7d4f" stroke-width="1.5"/>
+  <text x="46" y="593" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="400" font-size="14" fill="#1f5e3a"><tspan font-weight="700">Security:</tspan> Changes only through pull requests a human approves</text>
+
+  <!-- Versus Incident logo (inlined from assets/images/versus-incident.svg) -->
+  <g transform="translate(879.75,559.75) scale(0.5)">
+    <defs><g/><clipPath id="vi-63048a2c60"><path d="M 24.277344 18.101562 L 87.742188 18.101562 L 87.742188 73.355469 L 24.277344 73.355469 Z M 24.277344 18.101562 " clip-rule="nonzero"/></clipPath></defs>
+    <g fill="#223947" fill-opacity="1"><g transform="translate(19.248183, 90.34088)"><g><path d="M 0.90625 0 L 0.90625 -9 L 3.1875 -9 L 3.1875 0 Z M 0.90625 0 "/></g></g></g>
+    <g fill="#223947" fill-opacity="1"><g transform="translate(25.124885, 90.34088)"><g><path d="M 7.296875 -9 L 9.578125 -9 L 9.578125 0 L 7.171875 0 L 3.125 -5.515625 L 3.125 0 L 0.828125 0 L 0.828125 -9 L 3.21875 -9 L 7.296875 -3.5 Z M 7.296875 -9 "/></g></g></g>
+    <g fill="#223947" fill-opacity="1"><g transform="translate(37.326913, 90.34088)"><g><path d="M 5.125 0.125 C 4.488281 0.125 3.890625 0.00390625 3.328125 -0.234375 C 2.765625 -0.472656 2.273438 -0.804688 1.859375 -1.234375 C 1.441406 -1.660156 1.113281 -2.148438 0.875 -2.703125 C 0.632812 -3.265625 0.515625 -3.863281 0.515625 -4.5 C 0.515625 -5.132812 0.632812 -5.726562 0.875 -6.28125 C 1.113281 -6.84375 1.441406 -7.335938 1.859375 -7.765625 C 2.273438 -8.191406 2.765625 -8.523438 3.328125 -8.765625 C 3.890625 -9.003906 4.488281 -9.125 5.125 -9.125 C 6.019531 -9.125 6.832031 -8.890625 7.5625 -8.421875 C 8.300781 -7.953125 8.859375 -7.34375 9.234375 -6.59375 L 7.265625 -5.59375 C 7.066406 -5.988281 6.78125 -6.300781 6.40625 -6.53125 C 6.03125 -6.757812 5.601562 -6.875 5.125 -6.875 C 4.675781 -6.875 4.269531 -6.769531 3.90625 -6.5625 C 3.550781 -6.351562 3.269531 -6.070312 3.0625 -5.71875 C 2.851562 -5.363281 2.75 -4.957031 2.75 -4.5 C 2.75 -4.050781 2.851562 -3.644531 3.0625 -3.28125 C 3.269531 -2.925781 3.550781 -2.644531 3.90625 -2.4375 C 4.269531 -2.226562 4.675781 -2.125 5.125 -2.125 C 5.601562 -2.125 6.03125 -2.238281 6.40625 -2.46875 C 6.78125 -2.695312 7.066406 -3.007812 7.265625 -3.40625 L 9.234375 -2.40625 C 8.859375 -1.65625 8.300781 -1.046875 7.5625 -0.578125 C 6.832031 -0.109375 6.019531 0.125 5.125 0.125 Z M 5.125 0.125 "/></g></g></g>
+    <g fill="#223947" fill-opacity="1"><g transform="translate(48.719539, 90.34088)"><g><path d="M 0.90625 0 L 0.90625 -9 L 3.1875 -9 L 3.1875 0 Z M 0.90625 0 "/></g></g></g>
+    <g fill="#223947" fill-opacity="1"><g transform="translate(54.59624, 90.34088)"><g><path d="M 0.828125 0 L 0.828125 -9 L 3.9375 -9 C 4.5625 -9 5.144531 -8.878906 5.6875 -8.640625 C 6.238281 -8.410156 6.71875 -8.085938 7.125 -7.671875 C 7.53125 -7.265625 7.847656 -6.789062 8.078125 -6.25 C 8.316406 -5.707031 8.4375 -5.125 8.4375 -4.5 C 8.4375 -3.875 8.316406 -3.289062 8.078125 -2.75 C 7.847656 -2.207031 7.53125 -1.726562 7.125 -1.3125 C 6.71875 -0.90625 6.238281 -0.582031 5.6875 -0.34375 C 5.144531 -0.113281 4.5625 0 3.9375 0 Z M 3.125 -2 L 3.9375 -2 C 4.363281 -2 4.742188 -2.109375 5.078125 -2.328125 C 5.410156 -2.546875 5.675781 -2.84375 5.875 -3.21875 C 6.070312 -3.601562 6.171875 -4.03125 6.171875 -4.5 C 6.171875 -4.96875 6.070312 -5.390625 5.875 -5.765625 C 5.675781 -6.148438 5.410156 -6.453125 5.078125 -6.671875 C 4.742188 -6.890625 4.363281 -7 3.9375 -7 L 3.125 -7 Z M 3.125 -2 "/></g></g></g>
+    <g fill="#223947" fill-opacity="1"><g transform="translate(65.344344, 90.34088)"><g><path d="M 6.484375 -7 L 3.1875 -7 L 3.1875 -5.484375 L 5.96875 -5.484375 L 5.96875 -3.515625 L 3.1875 -3.515625 L 3.1875 -2 L 6.484375 -2 L 6.484375 0 L 0.90625 0 L 0.90625 -9 L 6.484375 -9 Z M 6.484375 -7 "/></g></g></g>
+    <g fill="#223947" fill-opacity="1"><g transform="translate(74.128899, 90.34088)"><g><path d="M 7.296875 -9 L 9.578125 -9 L 9.578125 0 L 7.171875 0 L 3.125 -5.515625 L 3.125 0 L 0.828125 0 L 0.828125 -9 L 3.21875 -9 L 7.296875 -3.5 Z M 7.296875 -9 "/></g></g></g>
+    <g fill="#223947" fill-opacity="1"><g transform="translate(86.330927, 90.34088)"><g><path d="M 6.5625 -9 L 6.5625 -7 L 4.34375 -7 L 4.34375 0 L 2.0625 0 L 2.0625 -7 L -0.140625 -7 L -0.140625 -9 Z M 6.5625 -9 "/></g></g></g>
+    <g clip-path="url(#vi-63048a2c60)"><path fill="#223947" d="M 53.554688 23.742188 L 56 27.984375 L 58.445312 23.742188 L 77.960938 23.742188 L 74.710938 29.378906 L 65.757812 44.886719 L 62.507812 50.519531 L 59.253906 56.15625 L 56 61.789062 L 52.75 56.15625 L 49.496094 50.519531 L 37.285156 29.378906 L 34.035156 23.742188 L 30.78125 18.109375 L 24.277344 18.109375 L 27.527344 23.742188 L 30.78125 29.378906 L 46.242188 56.15625 L 52.75 67.421875 L 56 73.058594 L 59.253906 67.421875 L 62.507812 61.789062 L 65.757812 56.15625 L 69.011719 50.519531 L 81.214844 29.378906 L 84.46875 23.742188 L 87.71875 18.109375 L 50.304688 18.109375 Z M 47.042969 23.742188 L 43.792969 18.109375 L 37.285156 18.109375 L 40.539062 23.742188 L 43.792969 29.378906 L 52.75 44.886719 L 56 50.519531 L 59.253906 44.886719 L 62.507812 39.25 L 68.203125 29.378906 L 61.699219 29.378906 L 59.253906 33.617188 L 56 39.25 L 50.304688 29.378906 Z M 65.757812 56.15625 L 62.507812 50.519531 Z M 65.757812 56.15625 " fill-opacity="1" fill-rule="evenodd"/></g>
+  </g>
+</svg>

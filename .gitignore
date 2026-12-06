@@ -16,3 +16,4 @@ pdf-build
 .DS_Store
 __pycache__
 .env
+.claude/settings.json

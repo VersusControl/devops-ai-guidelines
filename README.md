@@ -1,98 +1,78 @@
-# DevOps AI Guidelines & Learning Path
-
-**Sponsored by [Versus Incident](https://github.com/VersusControl/versus-incident)**
-
 <p align="center">
-  <img alt="DevOps AI Guidelines & Learning Path" src="https://cdn.jsdelivr.net/gh/VersusControl/devops-ai-guidelines@0eec1c0/resources/images/repo-cover.svg" width="100%">
+  <img alt="DevOps AI Guidelines: use AI to build, change, and run infrastructure safely, in five roadmap phases" src="./assets/images/repo-cover.svg" width="100%">
 </p>
 
-## Overview
+<p align="center"><b>Sponsored by</b></p>
 
-This repository provides everything you need to master AI in DevOps - from your first AI tool to becoming an AI Infrastructure Architect. Whether you're starting your AI journey, implementing AI in your team, or leading enterprise AI adoption, we've got comprehensive resources and proven frameworks to guide your success.
+<p align="center">
+  <a href="https://github.com/VersusControl/versus-incident"><img alt="Versus Incident" src="./assets/images/versus-incident.svg" height="88"></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://devopsvn.tech"><img alt="DevOps VN" src="./assets/images/devopsvn-icon-normal.svg" height="88"></a>
+</p>
 
-### What You'll Find Here
+# DevOps AI Guidelines
 
-- **Complete learning roadmap** from DevOps to AI Infrastructure Architect
-- **Structured tutorials** for AI fundamentals and advanced techniques
-- **Enterprise AI frameworks** for safe team implementation
-- **Career acceleration** strategies and interview preparation
-- **Daily productivity** tips and automation workflows
-- **Cloud optimization** using AI tools and techniques
+A practical learning path for DevOps engineers who want to use AI to build, change, and run infrastructure safely. You get a clear order of what to learn, a project idea for every step, and the security practices that keep AI away from your secrets, customer data, and production.
 
-## Repository Contents
+## What's in this repo
 
-### AI Learning Path for DevOps
+| | What it is | Start here |
+|---|---|---|
+| 🗺️ **AI Roadmap for DevOps Engineers** | Five phases, from using AI in daily work to AI agents that help run your infrastructure. Each phase has what to learn, a project idea, a "Done when" check, and a security practice. | [Read the roadmap](./00-ai-roadmap-for-devops/01-roadmap.md) |
+| 📘 **Phase guides** | A hands-on guide for each phase of the roadmap. | Coming soon, linked from the roadmap |
+| 📦 **Archive** | Earlier books and guides. They may be outdated. | [See the archive](#archive) |
 
-**Complete 18-month journey from DevOps Engineer to AI Infrastructure Architect**
+## The roadmap at a glance
 
-| Document                                                                  | Description                                                       | Status       |
-| ------------------------------------------------------------------------- | ----------------------------------------------------------------- | ------------ |
-| [**AI Roadmap Overview**](./01-ai-roadmap-for-devops/01-roadmap.md) | Complete visual learning path with 3 phases and navigation        | ✅ Available |
-| [**MCP for DevOps**](./02-mcp-for-devops/00-toc.md)                 | Complete guide to building MCP servers with Golang and Kubernetes | ✅ Available |
-| [**AI Agent for DevOps**](./03-ai-agent-for-devops/00-toc.md)       | Complete guide to building AI Agent with Golang and LangChain    | ✅ Available |
-| [**AI Agent for Monitoring**](./04-ai-agent-for-monitoring/00-contents.md) | The Versus SRE Agent - Monitor your systems and automatically escalate unexpected issues by learning what "normal" looks like | ✅ Available        |
-| [**AI Project Management**](./05-ai-project-management/00-toc.md) | An Engineer's Journey to Building an Intelligent Project Management with OpenClaw | ✅ Available        |
-| [**SRE Agent Brain**](./06-sre-agent-brain/00-contents.md) | The SRE Agent's Runbook Brain - Building system knowledge so your agent retrieves the right fix the moment an incident fires | ✅ Available        |
+Every phase uses one example: a DevOps assistant for a payment platform on AWS that takes card payments through Stripe.
 
-### For Teams & Organizations
+| Phase | You learn to | Project idea |
+|---|---|---|
+| [1. Work with AI every day](./00-ai-roadmap-for-devops/01-roadmap.md#phase-1-work-with-ai-every-day) | Get reliable help from AI on infrastructure work | A context pack for your Terraform repo |
+| [2. Add AI to your pipelines](./00-ai-roadmap-for-devops/01-roadmap.md#phase-2-add-ai-to-your-pipelines) | Make AI a reliable step in CI/CD | An AI reviewer for Terraform plans |
+| [3. Connect AI to your infrastructure](./00-ai-roadmap-for-devops/01-roadmap.md#phase-3-connect-ai-to-your-infrastructure) | Let AI read AWS, Stripe, and runbooks with least privilege | Read-only tools for the assistant |
+| [4. Let agents change infrastructure safely](./00-ai-roadmap-for-devops/01-roadmap.md#phase-4-let-agents-change-infrastructure-safely) | Let AI investigate and propose changes as pull requests | An incident and change agent with evals |
+| [5. Run AI in production](./00-ai-roadmap-for-devops/01-roadmap.md#phase-5-run-ai-in-production) | Run the assistant like any other production service | A traced, budgeted, audited service |
 
-| Document                                                                          | Description                                                        | Time to Read |
-| --------------------------------------------------------------------------------- | ------------------------------------------------------------------ | ------------ |
-| [**AI Guidelines for DevOps Teams**](./resources/ai-guidelines-devops-team.md) | Complete framework for implementing AI safely in your organization | 15-20 min    |
+Security comes with every phase. See [Security when you use AI](./00-ai-roadmap-for-devops/01-roadmap.md#security-when-you-use-ai).
 
-### For Individual Career Growth
+## Who it's for
 
-| Document                                                                         | Description                                                  | Time to Read |
-| -------------------------------------------------------------------------------- | ------------------------------------------------------------ | ------------ |
-| [**AI Interview Preparation Guide**](./resources/ai-mock-interview.md)        | Master AI-related DevOps interview questions and scenarios   | 10 min       |
-| [**10 Essential AI Prompts for DevOps**](./resources/10-ai-prompts-devops.md) | Ready-to-use prompts that will boost your daily productivity | 5 min        |
+- **DevOps, SRE, platform, and cloud engineers** who want to use AI in real infrastructure work.
+- **Team leads** who need a safe, step-by-step way to bring AI into their team.
 
-### For Cloud & Certification
+New to DevOps? Learn the basics first with the [DevOps VN series](https://devopsvn.tech/series/), then come back to Phase 1.
 
-| Document                                                                                   | Description                                                | Time to Read |
-| ------------------------------------------------------------------------------------------ | ---------------------------------------------------------- | ------------ |
-| [**AWS Certification 10x Faster with AI**](./resources/aws-certification-10x-faster.md) | Accelerate your AWS learning using AI tools and strategies | 8 min        |
+## Archive
 
-### Resources Example
+Earlier editions, kept for reference. They may use outdated tools, versions, or APIs.
 
-| Document                                                                                   | Description                                                | Time to Read |
-| ------------------------------------------------------------------------------------------ | ---------------------------------------------------------- | ------------ |
-| [**How I Use AI Assistant to Create AWS Infrastructure**](./resources/ai-assisted-aws-infrastructure-demo.md) | A conversation with your AI assistant about your infrastructure needs, and it builds everything for you. | 12 min        |
-| [**AI Infrastructure Agent for AWS**](./resources/ai-infrastructure-agent-for-aws.md) | Transform your AWS infrastructure management with natural language commands! | 12 min        |
+| Title | Type | Description |
+|---|---|---|
+| [AI Roadmap Overview (first edition)](./books-archive/01-ai-roadmap-for-devops/01-roadmap.md) | Roadmap | The earlier three-phase learning path and its foundation guides |
+| [MCP for DevOps](./books-archive/02-mcp-for-devops/00-toc.md) | Book | Building MCP servers with Go and Kubernetes |
+| [AI Agent for DevOps](./books-archive/03-ai-agent-for-devops/00-toc.md) | Book | Building an AI logging agent with LangChain |
+| [AI Agent for Monitoring](./books-archive/04-ai-agent-for-monitoring/00-contents.md) | Book | The Versus SRE Agent: learn what "normal" looks like and escalate new errors |
+| [AI Project Management](./books-archive/05-ai-project-management/00-toc.md) | Book | Building an AI project manager with OpenClaw |
+| [SRE Agent Brain](./books-archive/06-sre-agent-brain/00-contents.md) | Book | Giving an SRE agent runbook knowledge it can retrieve during incidents |
+| [Evaluating AI Agents](./books-archive/07-evaluating-ai-agents/00-contents.md) | Book | Measuring and improving a tool-using agent, with a DevOps incident agent as the example |
+| [AI Guidelines for DevOps Teams](./books-archive/resources/ai-guidelines-devops-team.md) | Guide | A framework for adopting AI safely in a team |
+| [We Hired an AI Junior DevOps](./books-archive/resources/ai-devops-junior.md) | Guide | How an AI assistant turned infrastructure requests into pull requests |
+| [How I Use an AI Assistant to Create AWS Infrastructure](./books-archive/resources/ai-assisted-aws-infrastructure-demo.md) | Guide | A conversation with an AI assistant that builds AWS infrastructure |
+| [AI Infrastructure Agent for AWS](./books-archive/resources/ai-infrastructure-agent-for-aws.md) | Guide | Managing AWS infrastructure with natural-language commands |
+| [10 Essential AI Prompts for DevOps](./books-archive/resources/10-ai-prompts-devops.md) | Guide | Ready-to-use prompts for daily DevOps work |
+| [AI Interview Preparation Guide](./books-archive/resources/ai-mock-interview.md) | Guide | AI-related DevOps interview questions and scenarios |
+| [AWS Certification 10x Faster with AI](./books-archive/resources/aws-certification-10x-faster.md) | Guide | Using AI tools to study for AWS certifications |
 
-## Quick Start Paths
+## Support this project
 
-### Individual DevOps Engineer
+If this roadmap helps you or your team, consider:
 
-1. Start with [10 AI Prompts](./resources/10-ai-prompts-devops.md) for immediate productivity gains
-2. Use [AWS AI Learning](./resources/aws-certification-10x-faster.md) to accelerate certifications
-3. Prepare for interviews with [AI Interview Guide](./resources/ai-mock-interview.md)
-
-### **Team Lead/Manager**
-
-1. Review [Team Guidelines](./resources/ai-guidelines-devops-team.md) for safe AI implementation
-2. Share [Daily Prompts](./resources/10-ai-prompts-devops.md) with your team
-3. Establish security framework from the guidelines
-
-### **Organization/CTO**
-
-1. Implement [AI Guidelines](./resources/ai-guidelines-devops-team.md) across teams
-2. Train teams using all resources as reference material
-3. Monitor and optimize based on provided frameworks
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Support This Project
-
-If these guidelines have helped your team implement AI safely and effectively, consider:
-
-- ⭐ **Starring** this repository
-- 💖 **Sponsoring** continued development
+- ⭐ Starring this repository
+- 💖 Sponsoring continued development
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-❤️-red?style=for-the-badge)](https://github.com/sponsors/hoalongnatsu)
 
----
+## License
 
-**Made with ❤️ by the DevOps VN community | Helping DevOps professionals thrive in the AI era**
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
