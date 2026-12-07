@@ -32,6 +32,11 @@ with working DevOps experience. No academic filler, no marketing.
   sets of items. Numbered lists only when order matters. Keep list items parallel.
 - **Book chapters** follow: an opening problem (1–3 paragraphs), the teaching, a hands-on part,
   at least one failure story or tradeoff, and a 3–5 bullet summary that ends with "Next:".
+- **One illustration per teaching section.** Every `##` section that explains a concept, a flow,
+  or a decision has its own diagram, placed right under the heading or beside the text it explains,
+  with specific alt text, and the prose reads the figure ("Read the figure from the left…").
+  Summaries and short navigation sections don't need one. A contents page gets one overview
+  illustration of the whole guide.
 - **Roadmap and overview pages** stay brief: a short intro, a summary table, and a short block per
   phase. Link out to the full guide instead of teaching everything on the page.
 

@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Tokens: a question and a log line</title>
+  <desc id="desc">The opening question and a webhook worker log line split into tokens: the 33-character question becomes 7 tokens, while the 142-character log line becomes 50 tokens because timestamps, IDs, and ARNs break into many small pieces</desc>
+  <defs>
+    <style>
+      .t { font-family:'Helvetica Neue', Arial, sans-serif; font-weight:700; fill:#1d2430; }
+      .d { font-family:'Helvetica Neue', Arial, sans-serif; font-weight:400; fill:#5a6b80; }
+      .m { font-family:Menlo, Consolas, monospace; font-weight:400; }
+      .z { font-family:'Helvetica Neue', Arial, sans-serif; font-weight:700; fill:#5a6b80; letter-spacing:1.2px; }
+      .node { fill:#ffffff; stroke:#1d2430; stroke-width:2; }
+      .key { fill:#e3ecf8; stroke:#3b6fb6; stroke-width:2; }
+      .zone { fill:#f1f4f8; stroke:#d5dce5; stroke-width:1; }
+    </style>
+  </defs>
+
+  <rect width="960" height="520" fill="#ffffff"/>
+
+  <!-- Question -->
+  <rect x="32" y="32" width="896" height="98" rx="14" class="zone"/>
+  <text x="48" y="58" class="z" font-size="14">QUESTION</text>
+  <text x="147" y="58" class="d" font-size="14">33 characters → <tspan font-weight="700" fill="#1d2430">7 tokens</tspan></text>
+  <rect x="48" y="76" width="39.3" height="30" rx="4" fill="#ffffff" stroke="#8a99ab" stroke-width="1"/>
+  <text x="55" y="96" class="m" font-size="14" fill="#1d2430">Why</text>
+  <rect x="91.3" y="76" width="39.3" height="30" rx="4" fill="#dfe5ec" stroke="#8a99ab" stroke-width="1"/>
+  <text x="98.3" y="96" class="m" font-size="14" fill="#1d2430"><tspan fill="#8a99ab">·</tspan>is</text>
+  <rect x="134.6" y="76" width="47.7" height="30" rx="4" fill="#ffffff" stroke="#8a99ab" stroke-width="1"/>
+  <text x="141.6" y="96" class="m" font-size="14" fill="#1d2430"><tspan fill="#8a99ab">·</tspan>the</text>
+  <rect x="186.3" y="76" width="81.4" height="30" rx="4" fill="#dfe5ec" stroke="#8a99ab" stroke-width="1"/>
+  <text x="193.3" y="96" class="m" font-size="14" fill="#1d2430"><tspan fill="#8a99ab">·</tspan>webhook</text>
+  <rect x="271.70000000000005" y="76" width="64.6" height="30" rx="4" fill="#ffffff" stroke="#8a99ab" stroke-width="1"/>
+  <text x="278.70000000000005" y="96" class="m" font-size="14" fill="#1d2430"><tspan fill="#8a99ab">·</tspan>queue</text>
+  <rect x="340.30000000000007" y="76" width="81.4" height="30" rx="4" fill="#dfe5ec" stroke="#8a99ab" stroke-width="1"/>
+  <text x="347.30000000000007" y="96" class="m" font-size="14" fill="#1d2430"><tspan fill="#8a99ab">·</tspan>growing</text>
+  <rect x="425.70000000000005" y="76" width="22.4" height="30" rx="4" fill="#ffffff" stroke="#8a99ab" stroke-width="1"/>
+  <text x="432.70000000000005" y="96" class="m" font-size="14" fill="#1d2430">?</text>
+
+  <!-- Log line -->
+  <rect x="32" y="150" width="896" height="168" rx="14" class="zone"/>
+  <text x="48" y="176" class="z" font-size="14">LOG LINE</text>
+  <text x="139" y="176" class="d" font-size="14">142 characters → <tspan font-weight="700" fill="#1d2430">50 tokens</tspan></text>
+  <rect x="48" y="194" width="39.3" height="30" rx="4" fill="#ffffff" stroke="#8a99ab" stroke-width="1"/>
+  <text x="55" y="214" class="m" font-size="14" fill="#1d2430">202</text>
+  <rect x="91.3" y="194" width="22.4" height="30" rx="4" fill="#dfe5ec" stroke="#8a99ab" stroke-width="1"/>
+  <text x="98.3" y="214" class="m" font-size="14" fill="#1d2430">6</text>
+  <rect x="117.69999999999999" y="194" width="22.4" height="30" rx="4" fill="#ffffff" stroke="#8a99ab" stroke-width="1"/>
+  <text x="124.69999999999999" y="214" class="m" font-size="14" fill="#1d2430">-</text>
+  <rect x="144.1" y="194" width="30.9" height="30" rx="4" fill="#dfe5ec" stroke="#8a99ab" stroke-width="1"/>
+  <text x="151.1" y="214" class="m" font-size="14" fill="#1d2430">12</text>
+  <rect x="179.0" y="194" width="22.4" height="30" rx="4" fill="#ffffff" stroke="#8a99ab" stroke-width="1"/>
+  <text x="186.0" y="214" class="m" font-size="14" fill="#1d2430">-</text>
+  <rect x="205.4" y="194" width="30.9" height="30" rx="4" fill="#dfe5ec" stroke="#8a99ab" stroke-width="1"/>
+  <text x="212.4" y="214" class="m" font-size="14" fill="#1d2430">03</text>
+  <rect x="240.3" y="194" width="22.4" height="30" rx="4" fill="#ffffff" stroke="#8a99ab" stroke-width="1"/>
+  <text x="247.3" y="214" class="m" font-size="14" fill="#1d2430">T</text>
+  <rect x="266.7" y="194" width="30.9" height="30" rx="4" fill="#dfe5ec" stroke="#8a99ab" stroke-width="1"/>
+  <text x="273.7" y="214" class="m" font-size="14" fill="#1d2430">14</text>
+  <rect x="301.59999999999997" y="194" width="22.4" height="30" rx="4" fill="#ffffff" stroke="#8a99ab" stroke-width="1"/>
+  <text x="308.59999999999997" y="214" class="m" font-size="14" fill="#1d2430">:</text>
+  <rect x="327.99999999999994" y="194" width="30.9" height="30" rx="4" fill="#dfe5ec" stroke="#8a99ab" stroke-width="1"/>
+  <text x="334.99999999999994" y="214" class="m" font-size="14" fill="#1d2430">02</text>
+  <rect x="362.8999999999999" y="194" width="22.4" height="30" rx="4" fill="#ffffff" stroke="#8a99ab" stroke-width="1"/>
+  <text x="369.8999999999999" y="214" class="m" font-size="14" fill="#1d2430">:</text>
+  <rect x="389.2999999999999" y="194" width="30.9" height="30" rx="4" fill="#dfe5ec" stroke="#8a99ab" stroke-width="1"/>
+  <text x="396.2999999999999" y="214" class="m" font-size="14" fill="#1d2430">11</text>
+  <rect x="424.1999999999999" y="194" width="22.4" height="30" rx="4" fill="#ffffff" stroke="#8a99ab" stroke-width="1"/>
+  <text x="431.1999999999999" y="214" class="m" font-size="14" fill="#1d2430">Z</text>
+  <rect x="450.59999999999985" y="194" width="64.6" height="30" rx="4" fill="#dfe5ec" stroke="#8a99ab" stroke-width="1"/>
+  <text x="457.59999999999985" y="214" class="m" font-size="14" fill="#1d2430"><tspan fill="#8a99ab">·</tspan>ERROR</text>
+  <rect x="519.1999999999998" y="194" width="81.4" height="30" rx="4" fill="#ffffff" stroke="#8a99ab" stroke-width="1"/>
+  <text x="526.1999999999998" y="214" class="m" font-size="14" fill="#1d2430"><tspan fill="#8a99ab">·</tspan>webhook</text>
+  <rect x="604.5999999999998" y="194" width="73.0" height="30" rx="4" fill="#dfe5ec" stroke="#8a99ab" stroke-width="1"/>
+  <text x="611.5999999999998" y="214" class="m" font-size="14" fill="#1d2430">-worker</text>
+  <rect x="681.5999999999998" y="194" width="22.4" height="30" rx="4" fill="#ffffff" stroke="#8a99ab" stroke-width="1"/>
+  <text x="688.5999999999998" y="214" class="m" font-size="14" fill="#1d2430">-</text>
+  <rect x="707.9999999999998" y="194" width="22.4" height="30" rx="4" fill="#dfe5ec" stroke="#8a99ab" stroke-width="1"/>
+  <text x="714.9999999999998" y="214" class="m" font-size="14" fill="#1d2430">7</text>
+  <rect x="734.3999999999997" y="194" width="22.4" height="30" rx="4" fill="#ffffff" stroke="#8a99ab" stroke-width="1"/>
+  <text x="741.3999999999997" y="214" class="m" font-size="14" fill="#1d2430">f</text>
+  <rect x="760.7999999999997" y="194" width="22.4" height="30" rx="4" fill="#dfe5ec" stroke="#8a99ab" stroke-width="1"/>
+  <text x="767.7999999999997" y="214" class="m" font-size="14" fill="#1d2430">9</text>
+  <rect x="787.1999999999997" y="194" width="22.4" height="30" rx="4" fill="#ffffff" stroke="#8a99ab" stroke-width="1"/>
+  <text x="794.1999999999997" y="214" class="m" font-size="14" fill="#1d2430">c</text>
+  <rect x="813.5999999999997" y="194" width="39.3" height="30" rx="4" fill="#dfe5ec" stroke="#8a99ab" stroke-width="1"/>
+  <text x="820.5999999999997" y="214" class="m" font-size="14" fill="#1d2430"><tspan fill="#8a99ab">·</tspan>sq</text>
+  <rect x="856.8999999999996" y="194" width="22.4" height="30" rx="4" fill="#ffffff" stroke="#8a99ab" stroke-width="1"/>
+  <text x="863.8999999999996" y="214" class="m" font-size="14" fill="#1d2430">s</text>
+  <rect x="883.2999999999996" y="194" width="22.4" height="30" rx="4" fill="#dfe5ec" stroke="#8a99ab" stroke-width="1"/>
+  <text x="890.2999999999996" y="214" class="m" font-size="14" fill="#1d2430">:</text>
+  <rect x="48" y="232" width="81.4" height="30" rx="4" fill="#ffffff" stroke="#8a99ab" stroke-width="1"/>
+  <text x="55" y="252" class="m" font-size="14" fill="#1d2430"><tspan fill="#8a99ab">·</tspan>Receive</text>
+  <rect x="133.4" y="232" width="73.0" height="30" rx="4" fill="#dfe5ec" stroke="#8a99ab" stroke-width="1"/>
+  <text x="140.4" y="252" class="m" font-size="14" fill="#1d2430">Message</text>
+  <rect x="210.4" y="232" width="73.0" height="30" rx="4" fill="#ffffff" stroke="#8a99ab" stroke-width="1"/>
+  <text x="217.4" y="252" class="m" font-size="14" fill="#1d2430"><tspan fill="#8a99ab">·</tspan>failed</text>
+  <rect x="287.4" y="232" width="22.4" height="30" rx="4" fill="#dfe5ec" stroke="#8a99ab" stroke-width="1"/>
+  <text x="294.4" y="252" class="m" font-size="14" fill="#1d2430">:</text>
+  <rect x="313.79999999999995" y="232" width="73.0" height="30" rx="4" fill="#ffffff" stroke="#8a99ab" stroke-width="1"/>
+  <text x="320.79999999999995" y="252" class="m" font-size="14" fill="#1d2430"><tspan fill="#8a99ab">·</tspan>Access</text>
+  <rect x="390.79999999999995" y="232" width="64.6" height="30" rx="4" fill="#dfe5ec" stroke="#8a99ab" stroke-width="1"/>
+  <text x="397.79999999999995" y="252" class="m" font-size="14" fill="#1d2430">Denied</text>
+  <rect x="459.4" y="232" width="47.7" height="30" rx="4" fill="#ffffff" stroke="#8a99ab" stroke-width="1"/>
+  <text x="466.4" y="252" class="m" font-size="14" fill="#1d2430"><tspan fill="#8a99ab">·</tspan>for</text>
+  <rect x="511.09999999999997" y="232" width="47.7" height="30" rx="4" fill="#dfe5ec" stroke="#8a99ab" stroke-width="1"/>
+  <text x="518.0999999999999" y="252" class="m" font-size="14" fill="#1d2430"><tspan fill="#8a99ab">·</tspan>arn</text>
+  <rect x="562.8" y="232" width="22.4" height="30" rx="4" fill="#ffffff" stroke="#8a99ab" stroke-width="1"/>
+  <text x="569.8" y="252" class="m" font-size="14" fill="#1d2430">:</text>
+  <rect x="589.1999999999999" y="232" width="39.3" height="30" rx="4" fill="#dfe5ec" stroke="#8a99ab" stroke-width="1"/>
+  <text x="596.1999999999999" y="252" class="m" font-size="14" fill="#1d2430">aws</text>
+  <rect x="632.4999999999999" y="232" width="30.9" height="30" rx="4" fill="#ffffff" stroke="#8a99ab" stroke-width="1"/>
+  <text x="639.4999999999999" y="252" class="m" font-size="14" fill="#1d2430">:s</text>
+  <rect x="667.3999999999999" y="232" width="30.9" height="30" rx="4" fill="#dfe5ec" stroke="#8a99ab" stroke-width="1"/>
+  <text x="674.3999999999999" y="252" class="m" font-size="14" fill="#1d2430">qs</text>
+  <rect x="702.2999999999998" y="232" width="22.4" height="30" rx="4" fill="#ffffff" stroke="#8a99ab" stroke-width="1"/>
+  <text x="709.2999999999998" y="252" class="m" font-size="14" fill="#1d2430">:</text>
+  <rect x="728.6999999999998" y="232" width="30.9" height="30" rx="4" fill="#dfe5ec" stroke="#8a99ab" stroke-width="1"/>
+  <text x="735.6999999999998" y="252" class="m" font-size="14" fill="#1d2430">us</text>
+  <rect x="763.5999999999998" y="232" width="56.1" height="30" rx="4" fill="#ffffff" stroke="#8a99ab" stroke-width="1"/>
+  <text x="770.5999999999998" y="252" class="m" font-size="14" fill="#1d2430">-east</text>
+  <rect x="823.6999999999998" y="232" width="22.4" height="30" rx="4" fill="#dfe5ec" stroke="#8a99ab" stroke-width="1"/>
+  <text x="830.6999999999998" y="252" class="m" font-size="14" fill="#1d2430">-</text>
+  <rect x="850.0999999999998" y="232" width="22.4" height="30" rx="4" fill="#ffffff" stroke="#8a99ab" stroke-width="1"/>
+  <text x="857.0999999999998" y="252" class="m" font-size="14" fill="#1d2430">1</text>
+  <rect x="876.4999999999998" y="232" width="22.4" height="30" rx="4" fill="#dfe5ec" stroke="#8a99ab" stroke-width="1"/>
+  <text x="883.4999999999998" y="252" class="m" font-size="14" fill="#1d2430">:</text>
+  <rect x="48" y="270" width="39.3" height="30" rx="4" fill="#ffffff" stroke="#8a99ab" stroke-width="1"/>
+  <text x="55" y="290" class="m" font-size="14" fill="#1d2430">123</text>
+  <rect x="91.3" y="270" width="39.3" height="30" rx="4" fill="#dfe5ec" stroke="#8a99ab" stroke-width="1"/>
+  <text x="98.3" y="290" class="m" font-size="14" fill="#1d2430">456</text>
+  <rect x="134.6" y="270" width="39.3" height="30" rx="4" fill="#ffffff" stroke="#8a99ab" stroke-width="1"/>
+  <text x="141.6" y="290" class="m" font-size="14" fill="#1d2430">789</text>
+  <rect x="177.89999999999998" y="270" width="39.3" height="30" rx="4" fill="#dfe5ec" stroke="#8a99ab" stroke-width="1"/>
+  <text x="184.89999999999998" y="290" class="m" font-size="14" fill="#1d2430">012</text>
+  <rect x="221.2" y="270" width="22.4" height="30" rx="4" fill="#ffffff" stroke="#8a99ab" stroke-width="1"/>
+  <text x="228.2" y="290" class="m" font-size="14" fill="#1d2430">:</text>
+  <rect x="247.6" y="270" width="64.6" height="30" rx="4" fill="#dfe5ec" stroke="#8a99ab" stroke-width="1"/>
+  <text x="254.6" y="290" class="m" font-size="14" fill="#1d2430">stripe</text>
+  <rect x="316.2" y="270" width="47.7" height="30" rx="4" fill="#ffffff" stroke="#8a99ab" stroke-width="1"/>
+  <text x="323.2" y="290" class="m" font-size="14" fill="#1d2430">-web</text>
+  <rect x="367.9" y="270" width="56.1" height="30" rx="4" fill="#dfe5ec" stroke="#8a99ab" stroke-width="1"/>
+  <text x="374.9" y="290" class="m" font-size="14" fill="#1d2430">hooks</text>
+
+  <!-- Characters per token -->
+  <rect x="32" y="338" width="520" height="118" rx="14" class="zone"/>
+  <text x="48" y="364" class="z" font-size="14">CHARACTERS PER TOKEN</text>
+  <text x="48" y="398" class="t" font-size="15">Question</text>
+  <rect x="136" y="380" width="300.8" height="24" rx="4" fill="#b8c3d1"/>
+  <text x="446.8" y="398" class="t" font-size="15">4.7</text>
+  <text x="48" y="434" class="t" font-size="15">Log line</text>
+  <rect x="136" y="416" width="179.2" height="24" rx="4" fill="#3b6fb6"/>
+  <text x="325.2" y="434" class="t" font-size="15">2.8</text>
+
+  <text x="32" y="486" class="d" font-size="14">A dot (<tspan fill="#8a99ab">·</tspan>) marks a leading space. Split by OpenAI's <tspan class="m" font-size="14">o200k_base</tspan> tokenizer. Other models split differently.</text>
+
+  <!-- Versus Incident logo (inlined from assets/images/versus-incident.svg) -->
+  <g transform="translate(879.75,439.75) scale(0.5)">
+    <defs><g/><clipPath id="vi-63048a2c60"><path d="M 24.277344 18.101562 L 87.742188 18.101562 L 87.742188 73.355469 L 24.277344 73.355469 Z M 24.277344 18.101562 " clip-rule="nonzero"/></clipPath></defs>
+    <g fill="#223947" fill-opacity="1"><g transform="translate(19.248183, 90.34088)"><g><path d="M 0.90625 0 L 0.90625 -9 L 3.1875 -9 L 3.1875 0 Z M 0.90625 0 "/></g></g></g>
+    <g fill="#223947" fill-opacity="1"><g transform="translate(25.124885, 90.34088)"><g><path d="M 7.296875 -9 L 9.578125 -9 L 9.578125 0 L 7.171875 0 L 3.125 -5.515625 L 3.125 0 L 0.828125 0 L 0.828125 -9 L 3.21875 -9 L 7.296875 -3.5 Z M 7.296875 -9 "/></g></g></g>
+    <g fill="#223947" fill-opacity="1"><g transform="translate(37.326913, 90.34088)"><g><path d="M 5.125 0.125 C 4.488281 0.125 3.890625 0.00390625 3.328125 -0.234375 C 2.765625 -0.472656 2.273438 -0.804688 1.859375 -1.234375 C 1.441406 -1.660156 1.113281 -2.148438 0.875 -2.703125 C 0.632812 -3.265625 0.515625 -3.863281 0.515625 -4.5 C 0.515625 -5.132812 0.632812 -5.726562 0.875 -6.28125 C 1.113281 -6.84375 1.441406 -7.335938 1.859375 -7.765625 C 2.273438 -8.191406 2.765625 -8.523438 3.328125 -8.765625 C 3.890625 -9.003906 4.488281 -9.125 5.125 -9.125 C 6.019531 -9.125 6.832031 -8.890625 7.5625 -8.421875 C 8.300781 -7.953125 8.859375 -7.34375 9.234375 -6.59375 L 7.265625 -5.59375 C 7.066406 -5.988281 6.78125 -6.300781 6.40625 -6.53125 C 6.03125 -6.757812 5.601562 -6.875 5.125 -6.875 C 4.675781 -6.875 4.269531 -6.769531 3.90625 -6.5625 C 3.550781 -6.351562 3.269531 -6.070312 3.0625 -5.71875 C 2.851562 -5.363281 2.75 -4.957031 2.75 -4.5 C 2.75 -4.050781 2.851562 -3.644531 3.0625 -3.28125 C 3.269531 -2.925781 3.550781 -2.644531 3.90625 -2.4375 C 4.269531 -2.226562 4.675781 -2.125 5.125 -2.125 C 5.601562 -2.125 6.03125 -2.238281 6.40625 -2.46875 C 6.78125 -2.695312 7.066406 -3.007812 7.265625 -3.40625 L 9.234375 -2.40625 C 8.859375 -1.65625 8.300781 -1.046875 7.5625 -0.578125 C 6.832031 -0.109375 6.019531 0.125 5.125 0.125 Z M 5.125 0.125 "/></g></g></g>
+    <g fill="#223947" fill-opacity="1"><g transform="translate(48.719539, 90.34088)"><g><path d="M 0.90625 0 L 0.90625 -9 L 3.1875 -9 L 3.1875 0 Z M 0.90625 0 "/></g></g></g>
+    <g fill="#223947" fill-opacity="1"><g transform="translate(54.59624, 90.34088)"><g><path d="M 0.828125 0 L 0.828125 -9 L 3.9375 -9 C 4.5625 -9 5.144531 -8.878906 5.6875 -8.640625 C 6.238281 -8.410156 6.71875 -8.085938 7.125 -7.671875 C 7.53125 -7.265625 7.847656 -6.789062 8.078125 -6.25 C 8.316406 -5.707031 8.4375 -5.125 8.4375 -4.5 C 8.4375 -3.875 8.316406 -3.289062 8.078125 -2.75 C 7.847656 -2.207031 7.53125 -1.726562 7.125 -1.3125 C 6.71875 -0.90625 6.238281 -0.582031 5.6875 -0.34375 C 5.144531 -0.113281 4.5625 0 3.9375 0 Z M 3.125 -2 L 3.9375 -2 C 4.363281 -2 4.742188 -2.109375 5.078125 -2.328125 C 5.410156 -2.546875 5.675781 -2.84375 5.875 -3.21875 C 6.070312 -3.601562 6.171875 -4.03125 6.171875 -4.5 C 6.171875 -4.96875 6.070312 -5.390625 5.875 -5.765625 C 5.675781 -6.148438 5.410156 -6.453125 5.078125 -6.671875 C 4.742188 -6.890625 4.363281 -7 3.9375 -7 L 3.125 -7 Z M 3.125 -2 "/></g></g></g>
+    <g fill="#223947" fill-opacity="1"><g transform="translate(65.344344, 90.34088)"><g><path d="M 6.484375 -7 L 3.1875 -7 L 3.1875 -5.484375 L 5.96875 -5.484375 L 5.96875 -3.515625 L 3.1875 -3.515625 L 3.1875 -2 L 6.484375 -2 L 6.484375 0 L 0.90625 0 L 0.90625 -9 L 6.484375 -9 Z M 6.484375 -7 "/></g></g></g>
+    <g fill="#223947" fill-opacity="1"><g transform="translate(74.128899, 90.34088)"><g><path d="M 7.296875 -9 L 9.578125 -9 L 9.578125 0 L 7.171875 0 L 3.125 -5.515625 L 3.125 0 L 0.828125 0 L 0.828125 -9 L 3.21875 -9 L 7.296875 -3.5 Z M 7.296875 -9 "/></g></g></g>
+    <g fill="#223947" fill-opacity="1"><g transform="translate(86.330927, 90.34088)"><g><path d="M 6.5625 -9 L 6.5625 -7 L 4.34375 -7 L 4.34375 0 L 2.0625 0 L 2.0625 -7 L -0.140625 -7 L -0.140625 -9 Z M 6.5625 -9 "/></g></g></g>
+    <g clip-path="url(#vi-63048a2c60)"><path fill="#223947" d="M 53.554688 23.742188 L 56 27.984375 L 58.445312 23.742188 L 77.960938 23.742188 L 74.710938 29.378906 L 65.757812 44.886719 L 62.507812 50.519531 L 59.253906 56.15625 L 56 61.789062 L 52.75 56.15625 L 49.496094 50.519531 L 37.285156 29.378906 L 34.035156 23.742188 L 30.78125 18.109375 L 24.277344 18.109375 L 27.527344 23.742188 L 30.78125 29.378906 L 46.242188 56.15625 L 52.75 67.421875 L 56 73.058594 L 59.253906 67.421875 L 62.507812 61.789062 L 65.757812 56.15625 L 69.011719 50.519531 L 81.214844 29.378906 L 84.46875 23.742188 L 87.71875 18.109375 L 50.304688 18.109375 Z M 47.042969 23.742188 L 43.792969 18.109375 L 37.285156 18.109375 L 40.539062 23.742188 L 43.792969 29.378906 L 52.75 44.886719 L 56 50.519531 L 59.253906 44.886719 L 62.507812 39.25 L 68.203125 29.378906 L 61.699219 29.378906 L 59.253906 33.617188 L 56 39.25 L 50.304688 29.378906 Z M 65.757812 56.15625 L 62.507812 50.519531 Z M 65.757812 56.15625 " fill-opacity="1" fill-rule="evenodd"/></g>
+  </g>
+</svg>

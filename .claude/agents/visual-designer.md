@@ -32,14 +32,33 @@ archived images.
 - No decorative tags, chips, or badge pills listing technologies or slogans in illustrations.
   Label things with plain text instead.
 
+## Social-media images
+
+Social versions of a page's main illustration live in `assets/images/` as `<name>-facebook.svg`
+and `<name>-linkedin.svg`, each with a rendered PNG beside it (`rsvg-convert -w <width> -b white`),
+because Facebook and LinkedIn do not accept SVG. Sizes: Facebook feed 1080 x 1350 (4:5 portrait);
+LinkedIn shared image 1200 x 627 (landscape). Keep the main illustration's visual format (same
+bands, colors, number circles, security boxes, track row) and adapt it to the ratio instead of
+shrinking it: on Facebook a compact version of the same layout; on LinkedIn the same parts turned
+sideways (for a vertical poster: phases become columns, tracks become bars spanning the phases they
+cover). Cut words, not text size: social images carry little text. Write a short copy table first (phase
+name and project; topics only on Facebook; no durations, no per-phase security lines), use it in both images, and check legibility at phone-feed size
+(Facebook 540 px wide, LinkedIn 600 px wide). Body text at least 20 px on Facebook and 15 px on LinkedIn.
+Social images also carry a small GitHub star badge (the one allowed exception to "no chips"):
+GitHub's star-button shape with the Octicons `mark-github` icon (MIT), "Star", and the current
+star count as GitHub displays it (for example "1.6k"). Check the real count first with
+`curl -s https://api.github.com/repos/VersusControl/devops-ai-guidelines` (`stargazers_count`);
+never invent or round up a number GitHub wouldn't show. Place it top-right, secondary to the title.
+
 ## Brand mark (required)
 
-Every illustration (diagrams and covers) carries the Versus Incident logo from
-`assets/images/versus-incident.svg`.
+Every illustration (diagrams, covers, and social-media images) carries a small Versus Incident
+logo from `assets/images/versus-incident.svg`. Keep it small and quiet: a sign-off, not a feature.
 - Inline its markup inside a `<g transform="translate(X,Y) scale(S)">`; GitHub shows SVGs as
   `<img>`, which will not load another file. Copy its `<defs>` too.
 - Prefix every copied id with `vi-` and update each reference (`url(#...)`, `href`, `xlink:href`).
-- Place it bottom-right: about 56 px on a chapter diagram, about 80 px on a cover or overview,
+- Place it bottom-right: about 56 px on a chapter diagram, about 80 px on a cover, overview, or
+  social image (about 6–8% of the shorter side),
   with 24 px margins and 12 px clear space. Do not recolor, crop, or stretch it. No URL text.
 - Check the render: the logo must be visible and unclipped, and no unprefixed logo id may remain.
 

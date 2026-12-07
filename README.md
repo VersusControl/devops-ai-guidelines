@@ -19,7 +19,7 @@ A practical learning path for DevOps engineers who want to use AI to build, chan
 | | What it is | Start here |
 |---|---|---|
 | 🗺️ **AI Roadmap for DevOps Engineers** | Five phases, from using AI in daily work to AI agents that help run your infrastructure. Each phase has what to learn, a project idea, a "Done when" check, and a security practice. | [Read the roadmap](./00-ai-roadmap-for-devops/01-roadmap.md) |
-| 📘 **Phase guides** | A hands-on guide for each phase of the roadmap. | Coming soon, linked from the roadmap |
+| 📘 **Phase guides** | A hands-on guide for each phase of the roadmap. | [Phase 1: Work with AI every day](./01-work-with-ai-every-day/00-toc.md) (in progress) |
 | 📦 **Archive** | Earlier books and guides. They may be outdated. | [See the archive](#archive) |
 
 ## The roadmap at a glance

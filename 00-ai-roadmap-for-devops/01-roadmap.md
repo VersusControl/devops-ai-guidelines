@@ -35,7 +35,7 @@ Use your own platform if you have one. The phases work the same way for any AWS 
 
 ## How to use this roadmap
 
-- **This page gives the path, not the code.** Each phase lists what to learn and a *project idea*. Hands-on guides for each phase will follow.
+- **This page gives the path, not the code.** Each phase lists what to learn and a *project idea*. Each phase links to its hands-on guide as it is published.
 - **Each phase ends with a "Done when" check.** You finish a phase by passing its check, not by finishing the reading.
 - **Testing starts in Phase 2.** An *evaluation* (eval) is a repeatable test of an AI feature. Start early, and a model update won't change your tool's behavior without you noticing.
 - **Security is part of every phase.** Each phase adds one security practice that stays in place for the rest of the path. See [Security when you use AI](#security-when-you-use-ai).
@@ -59,6 +59,8 @@ Use your own platform if you have one. The phases work the same way for any AWS 
 ![Phase 1: the engineer gives an AI coding tool the task, the Terraform repo's AGENTS.md, the real artifact such as a failed plan, and redacted logs; Stripe keys, AWS credentials, customer data, and card data are blocked before they reach the context; the engineer reviews the output like a pull request before anything is merged](./images/phase-1-work-with-ai.svg)
 
 **Goal:** get reliable help from AI on infrastructure work, and understand why it fails.
+
+**Guide:** [Phase 1: Work with AI every day](../01-work-with-ai-every-day/00-toc.md). Chapter 1 is available; more chapters are coming.
 
 **Learn:**
 - **How models work.** A *large language model* (LLM) reads *tokens* (word pieces) inside a limited *context window*. Anything outside that window doesn't exist for the model.

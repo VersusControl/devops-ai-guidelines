@@ -15,7 +15,7 @@ and no front matter.
 | `00-ai-roadmap-for-devops/` | The learning-path hub. `01-roadmap.md` is the entry page; phase guides follow as `02-*.md` and so on | Yes |
 | `NN-<series>/` at the root | Current books being written (new editions), numbered from `01-` | Yes |
 | `books-archive/` | Earlier editions: the first roadmap (01), books 02–07, and the old `resources/` guides. May be outdated | No (see archive rules) |
-| `assets/images/` | Shared brand assets: `versus-incident.svg` (required on every illustration), the DevOps VN icons, and the README cover `repo-cover.svg` | Logos: no (owner-supplied). Cover: visual-designer |
+| `assets/images/` | Shared brand assets: `versus-incident.svg` (required on every illustration), the DevOps VN icons, the README cover `repo-cover.svg`, and social images (`<name>-facebook.svg/.png`, `<name>-linkedin.svg/.png`) | Logos: no (owner-supplied). Cover: visual-designer |
 | `README.md` | Repository index of books and guides | document-engineer |
 
 Anything matched by `.gitignore` is local-only: never reference it in content, link to it,
@@ -64,6 +64,25 @@ idea, a "Done when" check, and a Security line.
 - New books and phase guides must fit a phase: name the phase in the book's introduction, and
   add a link from the matching phase in `01-roadmap.md` when the guide is published. Phase
   diagrams live in `00-ai-roadmap-for-devops/images/`.
+
+## Phase guides
+
+Each roadmap phase gets its own folder at the root, numbered like the phase:
+
+```
+01-work-with-ai-every-day/        # Phase 1 (02-add-ai-to-your-pipelines/ for Phase 2, …)
+├── 00-toc.md                     # title, intro, sponsor block, overview illustration, chapter list
+├── 01-how-models-work.md         # "# 1. How models work"
+├── 02-<slug>.md                  # "# 2. <Title>"
+└── images/                       # one diagram per teaching section, named <chapter-slug>-<idea>.svg
+```
+
+- `00-toc.md` lists every planned chapter with a status (`✅ Available` or `🚧 Coming soon`), the
+  phase's project idea, its "Done when" check, and its security practice, taken from the roadmap.
+- Chapter files use one `#` heading `N. Title` in sentence case ("1. How models work") and `##` teaching sections. End with a short
+  summary and a "Next:" line that links the next chapter.
+- Place the sponsor block after the intro paragraphs, as in the roadmap.
+- The roadmap links each phase to its `00-toc.md` ("Guide: …") once the first chapter is published.
 
 ## A new book
 

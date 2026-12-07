@@ -36,7 +36,7 @@ is the `writing-style` skill.
    repetition. Do not cut useful explanation down to a checklist.
 5. Check that the chapter heading and its entry in `00-contents.md` match (number, title,
    file link), and that "Chapter N" references in the text point to the right chapter.
-6. Check that each diagram sits beside the text it explains, has specific alt text, and
+6. Check that every teaching section (`##`) has its own illustration, and that each diagram sits beside the text it explains, has specific alt text, and
    is introduced or read in the prose. Check relative links (`./images/...`, `./code/...`) by reading the target paths.
 7. Flag any secret, real hostname, or real customer data.
 8. You have no shell by design. technical-writer and the engineers own running code;

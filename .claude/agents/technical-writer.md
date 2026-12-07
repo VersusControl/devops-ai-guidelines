@@ -71,11 +71,14 @@ You read it and teach from it.
     block in the `book-conventions` skill (clone, `cd devops-ai-guidelines/<series>/code/chapter-NN`,
     runtime and keys, browse link).
 13. Never put API keys, account IDs, or real customer data in prose. Point to `.env.example`.
-14. Never put SVG markup in a chapter. Write a diagram brief instead: file path, the one
+14. Give every teaching section (`##`) its own illustration, as the `writing-style` skill
+    requires. Plan the diagrams while you outline, and brief visual-designer with one diagram
+    per section.
+15. Never put SVG markup in a chapter. Write a diagram brief instead: file path, the one
     idea it shows, the code files it is based on, and where it goes in the chapter.
-15. Use the link forms in the `book-conventions` skill: relative links inside a book, the
+16. Use the link forms in the `book-conventions` skill: relative links inside a book, the
     jsDelivr link only for the cover in `00-contents.md`.
-16. When reusing an idea from `books-archive/`, rewrite it for the new book and re-check
+17. When reusing an idea from `books-archive/`, rewrite it for the new book and re-check
     every version, API, and model name. Do not copy archived prose or code unverified.
 
 ## Running the pipeline
