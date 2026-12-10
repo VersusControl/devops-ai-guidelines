@@ -60,7 +60,7 @@ Use your own platform if you have one. The phases work the same way for any AWS 
 
 **Goal:** get reliable help from AI on infrastructure work, and understand why it fails.
 
-**Guide:** [Phase 1: Work with AI every day](../01-work-with-ai-every-day/00-toc.md). Chapter 1 is available; more chapters are coming.
+**Guide:** [Phase 1: Work with AI every day](../01-work-with-ai-every-day/00-toc.md). Chapters 1 and 2 are available; more chapters are coming.
 
 **Learn:**
 - **How models work.** A *large language model* (LLM) reads *tokens* (word pieces) inside a limited *context window*. Anything outside that window doesn't exist for the model.

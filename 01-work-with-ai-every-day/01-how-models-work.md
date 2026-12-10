@@ -120,4 +120,4 @@ Read the figure from left to right. *Redaction* means removing or masking sensit
 - Answers vary because each token is picked from several options. Treat one answer as one sample, and check it against real data.
 - Filter long inputs before you paste them. You get better answers and send less sensitive data.
 
-**Next:** Chapter 2, "Why AI gets infrastructure wrong" (coming soon, see the [Phase 1 contents](./00-toc.md)), shows how to spot made-up Terraform arguments and outdated AWS answers before they reach a pull request.
+**Next:** [Chapter 2: Why AI gets infrastructure wrong](./02-why-ai-gets-infrastructure-wrong.md) shows how to spot made-up Terraform arguments and outdated AWS answers before they reach a pull request.

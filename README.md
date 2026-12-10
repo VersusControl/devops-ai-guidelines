@@ -64,6 +64,10 @@ Earlier editions, kept for reference. They may use outdated tools, versions, or 
 | [AI Interview Preparation Guide](./books-archive/resources/ai-mock-interview.md) | Guide | AI-related DevOps interview questions and scenarios |
 | [AWS Certification 10x Faster with AI](./books-archive/resources/aws-certification-10x-faster.md) | Guide | Using AI tools to study for AWS certifications |
 
+## Contributing
+
+Found a mistake, or want to write a chapter? Read the [contributing guide](./CONTRIBUTING.md).
+
 ## Support this project
 
 If this roadmap helps you or your team, consider:

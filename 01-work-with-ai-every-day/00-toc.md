@@ -25,7 +25,7 @@ Read the figure from left to right. The first two chapters explain how a model w
 | # | Chapter | What you'll be able to do | Status |
 |---|---|---|---|
 | 1 | [How models work](./01-how-models-work.md) | Explain tokens, the context window, what a model can't see, and why the same question gets different answers | ✅ Available |
-| 2 | Why AI gets infrastructure wrong | Spot made-up Terraform arguments and outdated AWS answers before they reach a pull request | 🚧 Coming soon |
+| 2 | [Why AI gets infrastructure wrong](./02-why-ai-gets-infrastructure-wrong.md) | Spot made-up Terraform arguments, outdated AWS answers, and destructive changes before they reach a pull request | ✅ Available |
 | 3 | Give AI the right context | Turn a vague question into a request with the real plan, error, and expected format | 🚧 Coming soon |
 | 4 | AI coding tools and `AGENTS.md` | Set up a repository so AI tools follow your team's rules | 🚧 Coming soon |
 | 5 | Use AI safely | Keep secrets, customer data, and card data out of every prompt | 🚧 Coming soon |
