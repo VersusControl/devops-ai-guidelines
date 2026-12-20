@@ -207,7 +207,7 @@ When an AI fix contains `*` in `Action` or `Resource`, treat it as a draft, not 
 
 Each mistake in this chapter has a check that catches it. Read the figure from top to bottom, and run the checks in this order:
 
-1. **Tell the AI your provider version** and the existing resources it is changing. This prevents many loud and dangerous mistakes before they are written. [Chapter 3](./00-toc.md) (coming soon) covers this.
+1. **Tell the AI your provider version** and the existing resources it is changing. This prevents many loud and dangerous mistakes before they are written. [Chapter 3](./03-give-ai-the-right-context.md) covers this.
 2. **Run `terraform fmt` and `terraform validate`.** Validate catches removed and invented arguments.
 3. **Read the plan.** Look for `must be replaced`, `forces replacement`, and the destroy count. This catches dangerous changes.
 4. **Validate IAM policies with Access Analyzer, and look for `*`.** This catches misspelled actions and over-broad permissions.
@@ -223,4 +223,4 @@ None of these checks needs a new tool: Terraform, the AWS CLI, and the AWS docs 
 - Typos inside JSON policies pass every Terraform check. Validate policies with IAM Access Analyzer, and reject broad `*` fixes.
 - Always read the plan. `must be replaced` on a database is a stop sign, no matter how confident the answer was.
 
-**Next:** Chapter 3, "Give AI the right context" (coming soon, see the [Phase 1 contents](./00-toc.md)), shows how to turn a vague question into a request with the real plan, the error, your provider version, and the answer format you expect, so fewer of these mistakes get written in the first place.
+**Next:** [Chapter 3: Give AI the right context](./03-give-ai-the-right-context.md) shows how to turn a vague question into a request with the real plan, the error, your provider version, and the answer format you expect, so fewer of these mistakes get written in the first place.

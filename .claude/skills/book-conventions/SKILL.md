@@ -114,7 +114,8 @@ NN-<series>/                      # e.g. 01-evaluating-ai-agents (ask the owner 
 
 Follow the `writing-style` skill. In short: an opening problem; a "Get the code" section when a code
 folder exists; teaching sections in dependency order with expected output; one failure or
-tradeoff; "Where else this applies" when useful; a 3–5 bullet `### Summary` ending in `Next:`.
+tradeoff; "Where else this applies" when useful; a 3–5 bullet summary ending in `Next:` (`### Summary` in books whose chapters use `##` titles;
+`## Summary` in phase guides, whose chapters use a `#` title).
 
 "Get the code" block:
 

@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="title desc">
+  <title id="title">Filter the plan before you paste it</title>
+  <desc id="desc">On the left, the full plan for one new database is 79 lines, and 46 of them say known after apply; filtering those out leaves 33 lines that show every value you set, the sensitive password still masked, and the plan summary; errors are pasted in full, never paraphrased</desc>
+  <defs>
+    <style>
+      .t { font-family:'Helvetica Neue',Arial,sans-serif; font-weight:700; fill:#1d2430; }
+      .d { font-family:'Helvetica Neue',Arial,sans-serif; font-weight:400; fill:#5a6b80; }
+      .p { font-family:'Helvetica Neue',Arial,sans-serif; font-weight:400; fill:#1d2430; }
+      .z { font-family:'Helvetica Neue',Arial,sans-serif; font-weight:700; fill:#5a6b80; letter-spacing:1.2px; }
+      .m { font-family:Menlo,Consolas,monospace; font-weight:400; fill:#1d2430; }
+      .mb { font-family:Menlo,Consolas,monospace; font-weight:700; fill:#1d2430; }
+      .node { fill:#ffffff; stroke:#1d2430; stroke-width:2; }
+      .key { fill:#e3ecf8; stroke:#3b6fb6; stroke-width:2; }
+      .bad { fill:#fbeaea; stroke:#b03a2e; stroke-width:2; }
+      .good { fill:#e8f5ec; stroke:#2e7d4f; stroke-width:2; }
+      .term { fill:#f1f4f8; stroke:#c5cfdb; stroke-width:1.5; }
+      .red { fill:#b03a2e; }
+      .grn { fill:#2e7d4f; }
+      .acc { fill:#3b6fb6; }
+    </style>
+  </defs>
+
+  <rect width="960" height="560" fill="#ffffff"/>
+
+  <!-- Full plan -->
+  <rect x="32" y="24" width="224" height="460" rx="14" fill="#f1f4f8"/>
+  <text x="48" y="52" class="z" font-size="14">FULL PLAN · 79 LINES</text>
+  <rect x="48" y="72.0" width="150" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="48" y="76.4" width="150" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="56" y="80.8" width="120" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="66" y="85.2" width="106" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="66" y="89.6" width="147" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="94.0" width="79" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="98.4" width="85" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="66" y="102.8" width="135" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="107.2" width="123" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="111.6" width="91" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="116.0" width="166" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="120.4" width="113" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="124.8" width="89" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="129.2" width="132" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="66" y="133.6" width="123" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="66" y="138.0" width="75" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="66" y="142.4" width="155" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="146.8" width="79" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="151.2" width="167" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="155.6" width="141" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="160.0" width="143" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="66" y="164.4" width="110" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="168.8" width="113" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="173.2" width="158" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="177.6" width="114" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="182.0" width="146" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="186.4" width="133" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="190.8" width="144" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="195.2" width="128" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="199.6" width="78" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="66" y="204.0" width="81" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="208.4" width="104" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="212.8" width="130" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="217.2" width="159" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="66" y="221.6" width="155" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="226.0" width="78" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="66" y="230.4" width="77" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="66" y="234.8" width="163" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="66" y="239.2" width="159" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="66" y="243.6" width="109" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="248.0" width="152" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="252.4" width="143" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="66" y="256.8" width="157" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="66" y="261.2" width="127" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="66" y="265.6" width="106" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="270.0" width="161" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="274.4" width="119" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="66" y="278.8" width="155" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="66" y="283.2" width="114" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="66" y="287.6" width="72" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="292.0" width="129" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="66" y="296.4" width="115" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="300.8" width="91" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="305.2" width="148" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="66" y="309.6" width="84" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="314.0" width="133" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="66" y="318.4" width="77" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="322.8" width="97" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="66" y="327.2" width="168" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="331.6" width="106" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="66" y="336.0" width="86" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="340.4" width="164" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="344.8" width="101" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="349.2" width="120" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="66" y="353.6" width="120" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="358.0" width="133" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="362.4" width="80" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="366.8" width="91" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="66" y="371.2" width="127" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="375.6" width="121" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="66" y="380.0" width="140" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="384.4" width="105" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="388.8" width="87" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="393.2" width="125" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="66" y="397.6" width="140" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="66" y="402.0" width="105" height="2.6" rx="1" fill="#cdd5df"/>
+  <rect x="56" y="406.4" width="10" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="48" y="415.2" width="170" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="48" y="435.6" width="12" height="3" rx="1" fill="#cdd5df"/>
+  <text x="66" y="441.6" class="d" font-size="14">(known after apply) · 46 lines</text>
+  <rect x="48" y="457.6" width="12" height="3" rx="1" fill="#5a6b80"/>
+  <text x="66" y="463.6" class="p" font-size="14">kept · 33 lines</text>
+
+  <!-- Filtered plan -->
+  <rect x="548" y="24" width="380" height="320" rx="14" class="key"/>
+  <text x="564" y="52" class="z" font-size="14" style="fill:#3b6fb6">FILTERED · 33 LINES</text>
+  <rect x="564" y="72.0" width="150" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="564" y="76.4" width="150" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="572" y="80.8" width="120" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="582" y="85.2" width="160" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="582" y="89.6" width="123" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="582" y="94.0" width="115" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="582" y="98.4" width="157" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="582" y="102.8" width="118" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="582" y="107.2" width="99" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="582" y="111.6" width="89" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="582" y="116.0" width="80" height="2.6" rx="1" fill="#5a6b80"/>
+  <text x="564" y="140.4" class="m" font-size="14" xml:space="preserve">+ max_allocated_storage = 200</text>
+  <rect x="582" y="152.4" width="92" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="582" y="156.8" width="89" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="582" y="161.2" width="99" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="582" y="165.6" width="154" height="2.6" rx="1" fill="#5a6b80"/>
+  <text x="564" y="190.0" class="m" font-size="14" xml:space="preserve">+ password = (sensitive value)</text>
+  <rect x="582" y="202.0" width="99" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="582" y="206.4" width="71" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="582" y="210.8" width="132" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="582" y="215.2" width="145" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="582" y="219.6" width="93" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="582" y="224.0" width="103" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="582" y="228.4" width="106" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="582" y="232.8" width="70" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="582" y="237.2" width="88" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="582" y="241.6" width="123" height="2.6" rx="1" fill="#5a6b80"/>
+  <text x="564" y="266.0" class="m" font-size="14" xml:space="preserve">+ storage_encrypted = true</text>
+  <rect x="582" y="278.0" width="138" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="582" y="282.4" width="117" height="2.6" rx="1" fill="#5a6b80"/>
+  <rect x="572" y="286.8" width="10" height="2.6" rx="1" fill="#5a6b80"/>
+  <text x="564" y="315.6" class="m" font-size="14" xml:space="preserve">Plan: 1 to add, 0 to change, 0 to destroy.</text>
+
+  <!-- Filter step -->
+  <text x="402" y="148" text-anchor="middle" class="m" font-size="14" xml:space="preserve">terraform show -no-color tfplan</text>
+  <text x="402" y="168" text-anchor="middle" class="m" font-size="14" xml:space="preserve">| grep -v "known after apply"</text>
+  <line x1="266" y1="184" x2="526.5" y2="184" stroke="#1d2430" stroke-width="2.5"/>
+  <polygon points="538,184 526,178 526,190" fill="#1d2430"/>
+
+  <text x="32" y="524" class="t" font-size="15">Errors: <tspan class="p">paste in full, never paraphrased</tspan></text>
+
+  <!-- Versus Incident logo (inlined from assets/images/versus-incident.svg) -->
+  <g transform="translate(879.75,479.75) scale(0.5)">
+    <defs><g/><clipPath id="vi-63048a2c60"><path d="M 24.277344 18.101562 L 87.742188 18.101562 L 87.742188 73.355469 L 24.277344 73.355469 Z M 24.277344 18.101562 " clip-rule="nonzero"/></clipPath></defs><g fill="#223947" fill-opacity="1"><g transform="translate(19.248183, 90.34088)"><g><path d="M 0.90625 0 L 0.90625 -9 L 3.1875 -9 L 3.1875 0 Z M 0.90625 0 "/></g></g></g><g fill="#223947" fill-opacity="1"><g transform="translate(25.124885, 90.34088)"><g><path d="M 7.296875 -9 L 9.578125 -9 L 9.578125 0 L 7.171875 0 L 3.125 -5.515625 L 3.125 0 L 0.828125 0 L 0.828125 -9 L 3.21875 -9 L 7.296875 -3.5 Z M 7.296875 -9 "/></g></g></g><g fill="#223947" fill-opacity="1"><g transform="translate(37.326913, 90.34088)"><g><path d="M 5.125 0.125 C 4.488281 0.125 3.890625 0.00390625 3.328125 -0.234375 C 2.765625 -0.472656 2.273438 -0.804688 1.859375 -1.234375 C 1.441406 -1.660156 1.113281 -2.148438 0.875 -2.703125 C 0.632812 -3.265625 0.515625 -3.863281 0.515625 -4.5 C 0.515625 -5.132812 0.632812 -5.726562 0.875 -6.28125 C 1.113281 -6.84375 1.441406 -7.335938 1.859375 -7.765625 C 2.273438 -8.191406 2.765625 -8.523438 3.328125 -8.765625 C 3.890625 -9.003906 4.488281 -9.125 5.125 -9.125 C 6.019531 -9.125 6.832031 -8.890625 7.5625 -8.421875 C 8.300781 -7.953125 8.859375 -7.34375 9.234375 -6.59375 L 7.265625 -5.59375 C 7.066406 -5.988281 6.78125 -6.300781 6.40625 -6.53125 C 6.03125 -6.757812 5.601562 -6.875 5.125 -6.875 C 4.675781 -6.875 4.269531 -6.769531 3.90625 -6.5625 C 3.550781 -6.351562 3.269531 -6.070312 3.0625 -5.71875 C 2.851562 -5.363281 2.75 -4.957031 2.75 -4.5 C 2.75 -4.050781 2.851562 -3.644531 3.0625 -3.28125 C 3.269531 -2.925781 3.550781 -2.644531 3.90625 -2.4375 C 4.269531 -2.226562 4.675781 -2.125 5.125 -2.125 C 5.601562 -2.125 6.03125 -2.238281 6.40625 -2.46875 C 6.78125 -2.695312 7.066406 -3.007812 7.265625 -3.40625 L 9.234375 -2.40625 C 8.859375 -1.65625 8.300781 -1.046875 7.5625 -0.578125 C 6.832031 -0.109375 6.019531 0.125 5.125 0.125 Z M 5.125 0.125 "/></g></g></g><g fill="#223947" fill-opacity="1"><g transform="translate(48.719539, 90.34088)"><g><path d="M 0.90625 0 L 0.90625 -9 L 3.1875 -9 L 3.1875 0 Z M 0.90625 0 "/></g></g></g><g fill="#223947" fill-opacity="1"><g transform="translate(54.59624, 90.34088)"><g><path d="M 0.828125 0 L 0.828125 -9 L 3.9375 -9 C 4.5625 -9 5.144531 -8.878906 5.6875 -8.640625 C 6.238281 -8.410156 6.71875 -8.085938 7.125 -7.671875 C 7.53125 -7.265625 7.847656 -6.789062 8.078125 -6.25 C 8.316406 -5.707031 8.4375 -5.125 8.4375 -4.5 C 8.4375 -3.875 8.316406 -3.289062 8.078125 -2.75 C 7.847656 -2.207031 7.53125 -1.726562 7.125 -1.3125 C 6.71875 -0.90625 6.238281 -0.582031 5.6875 -0.34375 C 5.144531 -0.113281 4.5625 0 3.9375 0 Z M 3.125 -2 L 3.9375 -2 C 4.363281 -2 4.742188 -2.109375 5.078125 -2.328125 C 5.410156 -2.546875 5.675781 -2.84375 5.875 -3.21875 C 6.070312 -3.601562 6.171875 -4.03125 6.171875 -4.5 C 6.171875 -4.96875 6.070312 -5.390625 5.875 -5.765625 C 5.675781 -6.148438 5.410156 -6.453125 5.078125 -6.671875 C 4.742188 -6.890625 4.363281 -7 3.9375 -7 L 3.125 -7 Z M 3.125 -2 "/></g></g></g><g fill="#223947" fill-opacity="1"><g transform="translate(65.344344, 90.34088)"><g><path d="M 6.484375 -7 L 3.1875 -7 L 3.1875 -5.484375 L 5.96875 -5.484375 L 5.96875 -3.515625 L 3.1875 -3.515625 L 3.1875 -2 L 6.484375 -2 L 6.484375 0 L 0.90625 0 L 0.90625 -9 L 6.484375 -9 Z M 6.484375 -7 "/></g></g></g><g fill="#223947" fill-opacity="1"><g transform="translate(74.128899, 90.34088)"><g><path d="M 7.296875 -9 L 9.578125 -9 L 9.578125 0 L 7.171875 0 L 3.125 -5.515625 L 3.125 0 L 0.828125 0 L 0.828125 -9 L 3.21875 -9 L 7.296875 -3.5 Z M 7.296875 -9 "/></g></g></g><g fill="#223947" fill-opacity="1"><g transform="translate(86.330927, 90.34088)"><g><path d="M 6.5625 -9 L 6.5625 -7 L 4.34375 -7 L 4.34375 0 L 2.0625 0 L 2.0625 -7 L -0.140625 -7 L -0.140625 -9 Z M 6.5625 -9 "/></g></g></g><g clip-path="url(#vi-63048a2c60)"><path fill="#223947" d="M 53.554688 23.742188 L 56 27.984375 L 58.445312 23.742188 L 77.960938 23.742188 L 74.710938 29.378906 L 65.757812 44.886719 L 62.507812 50.519531 L 59.253906 56.15625 L 56 61.789062 L 52.75 56.15625 L 49.496094 50.519531 L 37.285156 29.378906 L 34.035156 23.742188 L 30.78125 18.109375 L 24.277344 18.109375 L 27.527344 23.742188 L 30.78125 29.378906 L 46.242188 56.15625 L 52.75 67.421875 L 56 73.058594 L 59.253906 67.421875 L 62.507812 61.789062 L 65.757812 56.15625 L 69.011719 50.519531 L 81.214844 29.378906 L 84.46875 23.742188 L 87.71875 18.109375 L 50.304688 18.109375 Z M 47.042969 23.742188 L 43.792969 18.109375 L 37.285156 18.109375 L 40.539062 23.742188 L 43.792969 29.378906 L 52.75 44.886719 L 56 50.519531 L 59.253906 44.886719 L 62.507812 39.25 L 68.203125 29.378906 L 61.699219 29.378906 L 59.253906 33.617188 L 56 39.25 L 50.304688 29.378906 Z M 65.757812 56.15625 L 62.507812 50.519531 Z M 65.757812 56.15625 " fill-opacity="1" fill-rule="evenodd"/></g>
+  </g>
+</svg>
